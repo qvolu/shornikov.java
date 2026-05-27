@@ -1,0 +1,15 @@
+Answer the questions
+
+Given bracket sequence: [((())()(())]]
+Can this sequence be considered correct?
+If the answer to the previous question is “no”, then what needs to be changed in it to make it correct?
+
+
+--------------------------------------------------------------------
+
+No, this sequence cannot be considered correct because the number of opening and closing brackets is different:
+Square brackets: "[" — 1, "]" — 2
+Round brackets:  "(" — 6, ")" — 5
+
+To make it correct, the number of opening and closing brackets must be equal. This can be done either by adding or removing brackets.
+For example add one "[" and one ")" or remove one extra brackets "("  and one "]".
